@@ -1,0 +1,1692 @@
+{
+ "source": "Unsplash (https://unsplash.com/license) – free to use commercially, no attribution required. Files downloaded and stored locally.",
+ "variants": {
+  "d": "desktop 1600x1000 (16:10) – used at >=1024px",
+  "t": "tablet 1200x960 (5:4) – used at 600-1023px",
+  "m": "mobile 720x960 (3:4) – used below 600px"
+ },
+ "images": [
+  {
+   "key": "living-01",
+   "unsplash_photo": "https://unsplash.com/photos/1600210492486-724fe5c67fb0",
+   "original_url": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0",
+   "alt": "Bright living room with linen sofas, layered cushions and a timber coffee table",
+   "category": "living",
+   "files": {
+    "d": "assets/images/living-01-d.webp",
+    "t": "assets/images/living-01-t.webp",
+    "m": "assets/images/living-01-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/",
+    "home-interior/home-interior-design/",
+    "portfolio/",
+    "portfolio/living-room/",
+    "projects/omr-3bhk/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "living-02",
+   "unsplash_photo": "https://unsplash.com/photos/1600585154084-4e5fe7c39198",
+   "original_url": "https://images.unsplash.com/photo-1600585154084-4e5fe7c39198",
+   "alt": "Open-plan living area with a modular sofa and floor-to-ceiling glazing",
+   "category": "living",
+   "files": {
+    "d": "assets/images/living-02-d.webp",
+    "t": "assets/images/living-02-t.webp",
+    "m": "assets/images/living-02-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/",
+    "home-interior/living-room-interior/",
+    "portfolio/",
+    "portfolio/living-room/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "living-03",
+   "unsplash_photo": "https://unsplash.com/photos/1618221195710-dd6b41faaea6",
+   "original_url": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6",
+   "alt": "Living room with grey sofa, rust ottomans and a green accent wall",
+   "category": "living",
+   "files": {
+    "d": "assets/images/living-03-d.webp",
+    "t": "assets/images/living-03-t.webp",
+    "m": "assets/images/living-03-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/living-room-interior/",
+    "portfolio/",
+    "portfolio/living-room/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "living-04",
+   "unsplash_photo": "https://unsplash.com/photos/1615971677499-5467cbab01c0",
+   "original_url": "https://images.unsplash.com/photo-1615971677499-5467cbab01c0",
+   "alt": "Navy feature wall with a tan leather sofa and brass accents",
+   "category": "living",
+   "files": {
+    "d": "assets/images/living-04-d.webp",
+    "t": "assets/images/living-04-t.webp",
+    "m": "assets/images/living-04-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/interior-style/",
+    "portfolio/",
+    "portfolio/living-room/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "living-05",
+   "unsplash_photo": "https://unsplash.com/photos/1616137422495-1e9e46e2aa77",
+   "original_url": "https://images.unsplash.com/photo-1616137422495-1e9e46e2aa77",
+   "alt": "Neutral living room with olive armchairs and a glass coffee table",
+   "category": "living",
+   "files": {
+    "d": "assets/images/living-05-d.webp",
+    "t": "assets/images/living-05-t.webp",
+    "m": "assets/images/living-05-m.webp"
+   },
+   "used_on": [
+    "gallery/",
+    "home-interior/living-room-interior/",
+    "home-interior/tv-unit/",
+    "portfolio/",
+    "portfolio/living-room/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "living-06",
+   "unsplash_photo": "https://unsplash.com/photos/1631679706909-1844bbd07221",
+   "original_url": "https://images.unsplash.com/photo-1631679706909-1844bbd07221",
+   "alt": "Soft cream living room with rattan mirrors and boucle seating",
+   "category": "living",
+   "files": {
+    "d": "assets/images/living-06-d.webp",
+    "t": "assets/images/living-06-t.webp",
+    "m": "assets/images/living-06-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/",
+    "home-interior/interior-style/",
+    "portfolio/",
+    "portfolio/living-room/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "living-07",
+   "unsplash_photo": "https://unsplash.com/photos/1616046229478-9901c5536a45",
+   "original_url": "https://images.unsplash.com/photo-1616046229478-9901c5536a45",
+   "alt": "Sage-toned living room with a round mirror, plants and a teak console",
+   "category": "living",
+   "files": {
+    "d": "assets/images/living-07-d.webp",
+    "t": "assets/images/living-07-t.webp",
+    "m": "assets/images/living-07-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/home-painting-services/",
+    "home-interior/wallpaper-design/",
+    "projects/coimbatore-apartment/",
+    "projects/omr-3bhk/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "living-08",
+   "unsplash_photo": "https://unsplash.com/photos/1632829882891-5047ccc421bc",
+   "original_url": "https://images.unsplash.com/photo-1632829882891-5047ccc421bc",
+   "alt": "Airy living room with a reclaimed-wood coffee table and pale sofas",
+   "category": "living",
+   "files": {
+    "d": "assets/images/living-08-d.webp",
+    "t": "assets/images/living-08-t.webp",
+    "m": "assets/images/living-08-m.webp"
+   },
+   "used_on": [
+    "about/",
+    "gallery/",
+    "home-interior/living-room-interior/",
+    "portfolio/",
+    "portfolio/living-room/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "living-09",
+   "unsplash_photo": "https://unsplash.com/photos/1615873968403-89e068629265",
+   "original_url": "https://images.unsplash.com/photo-1615873968403-89e068629265",
+   "alt": "Deep green wall with framed art above a cognac leather sofa",
+   "category": "living",
+   "files": {
+    "d": "assets/images/living-09-d.webp",
+    "t": "assets/images/living-09-t.webp",
+    "m": "assets/images/living-09-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/interior-style/",
+    "portfolio/",
+    "portfolio/living-room/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "living-10",
+   "unsplash_photo": "https://unsplash.com/photos/1554995207-c18c203602cb",
+   "original_url": "https://images.unsplash.com/photo-1554995207-c18c203602cb",
+   "alt": "Loft-style living room with a leather sofa and green feature wall",
+   "category": "living",
+   "files": {
+    "d": "assets/images/living-10-d.webp",
+    "t": "assets/images/living-10-t.webp",
+    "m": "assets/images/living-10-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "living-11",
+   "unsplash_photo": "https://unsplash.com/photos/1600566753086-00f18fb6b3ea",
+   "original_url": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea",
+   "alt": "Double-height living room with a timber staircase and modern sofas",
+   "category": "living",
+   "files": {
+    "d": "assets/images/living-11-d.webp",
+    "t": "assets/images/living-11-t.webp",
+    "m": "assets/images/living-11-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/home-interior-design/",
+    "home-interior/indoor-space-planning/",
+    "projects/",
+    "projects/adyar-villa/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "living-12",
+   "unsplash_photo": "https://unsplash.com/photos/1586023492125-27b2c045efd7",
+   "original_url": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7",
+   "alt": "Minimal living corner with a mustard armchair and framed monochrome art",
+   "category": "living",
+   "files": {
+    "d": "assets/images/living-12-d.webp",
+    "t": "assets/images/living-12-t.webp",
+    "m": "assets/images/living-12-m.webp"
+   },
+   "used_on": [
+    "gallery/",
+    "home-interior/tv-unit/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "kitchen-01",
+   "unsplash_photo": "https://unsplash.com/photos/1600585152220-90363fe7e115",
+   "original_url": "https://images.unsplash.com/photo-1600585152220-90363fe7e115",
+   "alt": "White modular kitchen with timber cabinetry and an island breakfast counter",
+   "category": "kitchen",
+   "files": {
+    "d": "assets/images/kitchen-01-d.webp",
+    "t": "assets/images/kitchen-01-t.webp",
+    "m": "assets/images/kitchen-01-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/",
+    "home-interior/home-interior-design/",
+    "home-interior/modular-kitchen-design/",
+    "portfolio/",
+    "portfolio/modular-kitchen/",
+    "projects/omr-3bhk/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "kitchen-02",
+   "unsplash_photo": "https://unsplash.com/photos/1600489000022-c2086d79f9d4",
+   "original_url": "https://images.unsplash.com/photo-1600489000022-c2086d79f9d4",
+   "alt": "L-shaped modular kitchen with charcoal base units and open shelving",
+   "category": "kitchen",
+   "files": {
+    "d": "assets/images/kitchen-02-d.webp",
+    "t": "assets/images/kitchen-02-t.webp",
+    "m": "assets/images/kitchen-02-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/modular-kitchen-design/",
+    "portfolio/",
+    "portfolio/modular-kitchen/",
+    "pricing/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "kitchen-03",
+   "unsplash_photo": "https://unsplash.com/photos/1556912172-45b7abe8b7e1",
+   "original_url": "https://images.unsplash.com/photo-1556912172-45b7abe8b7e1",
+   "alt": "Classic white kitchen with a marble island and pendant lights",
+   "category": "kitchen",
+   "files": {
+    "d": "assets/images/kitchen-03-d.webp",
+    "t": "assets/images/kitchen-03-t.webp",
+    "m": "assets/images/kitchen-03-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/electrical-and-plumbing-work/",
+    "portfolio/",
+    "portfolio/modular-kitchen/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "kitchen-04",
+   "unsplash_photo": "https://unsplash.com/photos/1628745277862-bc0b2d68c50c",
+   "original_url": "https://images.unsplash.com/photo-1628745277862-bc0b2d68c50c",
+   "alt": "Open kitchen with a white quartz island and integrated appliances",
+   "category": "kitchen",
+   "files": {
+    "d": "assets/images/kitchen-04-d.webp",
+    "t": "assets/images/kitchen-04-t.webp",
+    "m": "assets/images/kitchen-04-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/modular-kitchen-design/",
+    "portfolio/",
+    "portfolio/modular-kitchen/",
+    "projects/adyar-villa/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "kitchen-05",
+   "unsplash_photo": "https://unsplash.com/photos/1586208958839-06c17cacdf08",
+   "original_url": "https://images.unsplash.com/photo-1586208958839-06c17cacdf08",
+   "alt": "Green shaker cabinets with a built-in oven and grey stone counter",
+   "category": "kitchen",
+   "files": {
+    "d": "assets/images/kitchen-05-d.webp",
+    "t": "assets/images/kitchen-05-t.webp",
+    "m": "assets/images/kitchen-05-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/modular-kitchen-design/",
+    "portfolio/",
+    "portfolio/modular-kitchen/",
+    "projects/coimbatore-apartment/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "kitchen-06",
+   "unsplash_photo": "https://unsplash.com/photos/1507089947368-19c1da9775ae",
+   "original_url": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae",
+   "alt": "Bright kitchen with a long island, bar stools and glass pendants",
+   "category": "kitchen",
+   "files": {
+    "d": "assets/images/kitchen-06-d.webp",
+    "t": "assets/images/kitchen-06-t.webp",
+    "m": "assets/images/kitchen-06-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/modular-kitchen-design/",
+    "portfolio/",
+    "portfolio/modular-kitchen/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "kitchen-07",
+   "unsplash_photo": "https://unsplash.com/photos/1588854337236-6889d631faa8",
+   "original_url": "https://images.unsplash.com/photo-1588854337236-6889d631faa8",
+   "alt": "Contemporary kitchen with blue tall units and a waterfall stone counter",
+   "category": "kitchen",
+   "files": {
+    "d": "assets/images/kitchen-07-d.webp",
+    "t": "assets/images/kitchen-07-t.webp",
+    "m": "assets/images/kitchen-07-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/modular-kitchen-design/",
+    "portfolio/",
+    "portfolio/modular-kitchen/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "kitchen-08",
+   "unsplash_photo": "https://unsplash.com/photos/1484154218962-a197022b5858",
+   "original_url": "https://images.unsplash.com/photo-1484154218962-a197022b5858",
+   "alt": "Compact kitchen with stainless appliances and black pendant lamps",
+   "category": "kitchen",
+   "files": {
+    "d": "assets/images/kitchen-08-d.webp",
+    "t": "assets/images/kitchen-08-t.webp",
+    "m": "assets/images/kitchen-08-m.webp"
+   },
+   "used_on": [
+    "gallery/",
+    "portfolio/",
+    "portfolio/modular-kitchen/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "bedroom-01",
+   "unsplash_photo": "https://unsplash.com/photos/1616594039964-ae9021a400a0",
+   "original_url": "https://images.unsplash.com/photo-1616594039964-ae9021a400a0",
+   "alt": "Master bedroom with a channel-tufted headboard and a sculptural chandelier",
+   "category": "bedroom",
+   "files": {
+    "d": "assets/images/bedroom-01-d.webp",
+    "t": "assets/images/bedroom-01-t.webp",
+    "m": "assets/images/bedroom-01-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/",
+    "home-interior/bed-room-interior/",
+    "home-interior/home-interior-design/",
+    "portfolio/",
+    "portfolio/bedroom/",
+    "projects/adyar-villa/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "bedroom-02",
+   "unsplash_photo": "https://unsplash.com/photos/1617104678098-de229db51175",
+   "original_url": "https://images.unsplash.com/photo-1617104678098-de229db51175",
+   "alt": "Dark panelled bedroom wall with crisp white bedding and garden views",
+   "category": "bedroom",
+   "files": {
+    "d": "assets/images/bedroom-02-d.webp",
+    "t": "assets/images/bedroom-02-t.webp",
+    "m": "assets/images/bedroom-02-m.webp"
+   },
+   "used_on": [
+    "gallery/",
+    "home-interior/bed-room-interior/",
+    "portfolio/",
+    "portfolio/bedroom/",
+    "portfolio/wardrobe/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "bedroom-03",
+   "unsplash_photo": "https://unsplash.com/photos/1617098900591-3f90928e8c54",
+   "original_url": "https://images.unsplash.com/photo-1617098900591-3f90928e8c54",
+   "alt": "Hotel-style bedroom with a crystal chandelier and upholstered bench",
+   "category": "bedroom",
+   "files": {
+    "d": "assets/images/bedroom-03-d.webp",
+    "t": "assets/images/bedroom-03-t.webp",
+    "m": "assets/images/bedroom-03-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/bed-room-interior/",
+    "portfolio/",
+    "portfolio/bedroom/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "bedroom-04",
+   "unsplash_photo": "https://unsplash.com/photos/1618221118493-9cfa1a1c00da",
+   "original_url": "https://images.unsplash.com/photo-1618221118493-9cfa1a1c00da",
+   "alt": "Calm bedroom with a powder-blue wall and pleated pendant light",
+   "category": "bedroom",
+   "files": {
+    "d": "assets/images/bedroom-04-d.webp",
+    "t": "assets/images/bedroom-04-t.webp",
+    "m": "assets/images/bedroom-04-m.webp"
+   },
+   "used_on": [
+    "gallery/",
+    "home-interior/home-painting-services/",
+    "home-interior/wardrobes-and-loft/",
+    "portfolio/",
+    "portfolio/wardrobe/",
+    "projects/omr-3bhk/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "bedroom-05",
+   "unsplash_photo": "https://unsplash.com/photos/1615874959474-d609969a20ed",
+   "original_url": "https://images.unsplash.com/photo-1615874959474-d609969a20ed",
+   "alt": "Cosy bedroom with a woven pendant, layered throws and rattan accents",
+   "category": "bedroom",
+   "files": {
+    "d": "assets/images/bedroom-05-d.webp",
+    "t": "assets/images/bedroom-05-t.webp",
+    "m": "assets/images/bedroom-05-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/bed-room-interior/",
+    "portfolio/",
+    "portfolio/bedroom/",
+    "projects/coimbatore-apartment/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "bedroom-06",
+   "unsplash_photo": "https://unsplash.com/photos/1540518614846-7eded433c457",
+   "original_url": "https://images.unsplash.com/photo-1540518614846-7eded433c457",
+   "alt": "Bedroom with tan leather benches and bold wall art",
+   "category": "bedroom",
+   "files": {
+    "d": "assets/images/bedroom-06-d.webp",
+    "t": "assets/images/bedroom-06-t.webp",
+    "m": "assets/images/bedroom-06-m.webp"
+   },
+   "used_on": [
+    "gallery/",
+    "home-interior/bed-room-interior/",
+    "portfolio/",
+    "portfolio/bedroom/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "bedroom-07",
+   "unsplash_photo": "https://unsplash.com/photos/1571508601891-ca5e7a713859",
+   "original_url": "https://images.unsplash.com/photo-1571508601891-ca5e7a713859",
+   "alt": "Bedroom with patterned cushions, gallery frames and indoor plants",
+   "category": "bedroom",
+   "files": {
+    "d": "assets/images/bedroom-07-d.webp",
+    "t": "assets/images/bedroom-07-t.webp",
+    "m": "assets/images/bedroom-07-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "portfolio/",
+    "portfolio/wardrobe/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "bedroom-08",
+   "unsplash_photo": "https://unsplash.com/photos/1631049307264-da0ec9d70304",
+   "original_url": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304",
+   "alt": "Modern bedroom with a padded headboard panel and wooden side tables",
+   "category": "bedroom",
+   "files": {
+    "d": "assets/images/bedroom-08-d.webp",
+    "t": "assets/images/bedroom-08-t.webp",
+    "m": "assets/images/bedroom-08-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/wardrobes-and-loft/",
+    "portfolio/",
+    "portfolio/wardrobe/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "bathroom-01",
+   "unsplash_photo": "https://unsplash.com/photos/1604709177225-055f99402ea3",
+   "original_url": "https://images.unsplash.com/photo-1604709177225-055f99402ea3",
+   "alt": "Grey stone bathroom with a freestanding tub and black round mirror",
+   "category": "bathroom",
+   "files": {
+    "d": "assets/images/bathroom-01-d.webp",
+    "t": "assets/images/bathroom-01-t.webp",
+    "m": "assets/images/bathroom-01-m.webp"
+   },
+   "used_on": [
+    "gallery/",
+    "home-interior/",
+    "home-interior/bathroom-interior/",
+    "home-interior/electrical-and-plumbing-work/",
+    "portfolio/",
+    "portfolio/bathroom/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "bathroom-02",
+   "unsplash_photo": "https://unsplash.com/photos/1620626011761-996317b8d101",
+   "original_url": "https://images.unsplash.com/photo-1620626011761-996317b8d101",
+   "alt": "Spa-like white bathroom with a freestanding bathtub and plants",
+   "category": "bathroom",
+   "files": {
+    "d": "assets/images/bathroom-02-d.webp",
+    "t": "assets/images/bathroom-02-t.webp",
+    "m": "assets/images/bathroom-02-m.webp"
+   },
+   "used_on": [
+    "gallery/",
+    "home-interior/bathroom-interior/",
+    "portfolio/",
+    "portfolio/bathroom/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "bathroom-03",
+   "unsplash_photo": "https://unsplash.com/photos/1564540583246-934409427776",
+   "original_url": "https://images.unsplash.com/photo-1564540583246-934409427776",
+   "alt": "Marble-clad bathroom with twin oval mirrors and brass taps",
+   "category": "bathroom",
+   "files": {
+    "d": "assets/images/bathroom-03-d.webp",
+    "t": "assets/images/bathroom-03-t.webp",
+    "m": "assets/images/bathroom-03-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/bathroom-interior/",
+    "portfolio/",
+    "portfolio/bathroom/",
+    "projects/adyar-villa/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "bathroom-04",
+   "unsplash_photo": "https://unsplash.com/photos/1631889993959-41b4e9c6e3c5",
+   "original_url": "https://images.unsplash.com/photo-1631889993959-41b4e9c6e3c5",
+   "alt": "Bathroom with timber slat wall panel and wall-hung vanity",
+   "category": "bathroom",
+   "files": {
+    "d": "assets/images/bathroom-04-d.webp",
+    "t": "assets/images/bathroom-04-t.webp",
+    "m": "assets/images/bathroom-04-m.webp"
+   },
+   "used_on": [
+    "gallery/",
+    "portfolio/",
+    "portfolio/bathroom/",
+    "projects/coimbatore-apartment/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "bathroom-05",
+   "unsplash_photo": "https://unsplash.com/photos/1595514535415-dae8580c416c",
+   "original_url": "https://images.unsplash.com/photo-1595514535415-dae8580c416c",
+   "alt": "Sage bathroom with a floating oak vanity and twin vessel basins",
+   "category": "bathroom",
+   "files": {
+    "d": "assets/images/bathroom-05-d.webp",
+    "t": "assets/images/bathroom-05-t.webp",
+    "m": "assets/images/bathroom-05-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/bathroom-interior/",
+    "portfolio/",
+    "portfolio/bathroom/",
+    "projects/omr-3bhk/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "bathroom-06",
+   "unsplash_photo": "https://unsplash.com/photos/1600566752355-35792bedcfea",
+   "original_url": "https://images.unsplash.com/photo-1600566752355-35792bedcfea",
+   "alt": "Monochrome bathroom with a deep bathtub and high clerestory window",
+   "category": "bathroom",
+   "files": {
+    "d": "assets/images/bathroom-06-d.webp",
+    "t": "assets/images/bathroom-06-t.webp",
+    "m": "assets/images/bathroom-06-m.webp"
+   },
+   "used_on": [
+    "gallery/",
+    "portfolio/",
+    "portfolio/bathroom/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "dining-01",
+   "unsplash_photo": "https://unsplash.com/photos/1617806118233-18e1de247200",
+   "original_url": "https://images.unsplash.com/photo-1617806118233-18e1de247200",
+   "alt": "Dining area with emerald velvet chairs and a round wall mirror",
+   "category": "dining",
+   "files": {
+    "d": "assets/images/dining-01-d.webp",
+    "t": "assets/images/dining-01-t.webp",
+    "m": "assets/images/dining-01-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/",
+    "home-interior/crockery-unit/",
+    "home-interior/dining-room-interior/",
+    "projects/omr-3bhk/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "dining-02",
+   "unsplash_photo": "https://unsplash.com/photos/1600607687920-4e2a09cf159d",
+   "original_url": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d",
+   "alt": "Black dining table with grey chairs beside a glass-railed staircase",
+   "category": "dining",
+   "files": {
+    "d": "assets/images/dining-02-d.webp",
+    "t": "assets/images/dining-02-t.webp",
+    "m": "assets/images/dining-02-m.webp"
+   },
+   "used_on": [
+    "gallery/",
+    "home-interior/dining-room-interior/",
+    "home-interior/indoor-space-planning/",
+    "projects/adyar-villa/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "dining-03",
+   "unsplash_photo": "https://unsplash.com/photos/1560185007-cde436f6a4d0",
+   "original_url": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0",
+   "alt": "Open dining room with a timber table and pendant lights",
+   "category": "dining",
+   "files": {
+    "d": "assets/images/dining-03-d.webp",
+    "t": "assets/images/dining-03-t.webp",
+    "m": "assets/images/dining-03-m.webp"
+   },
+   "used_on": [
+    "gallery/",
+    "home-interior/dining-room-interior/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "dining-04",
+   "unsplash_photo": "https://unsplash.com/photos/1604014237800-1c9102c219da",
+   "original_url": "https://images.unsplash.com/photo-1604014237800-1c9102c219da",
+   "alt": "Indoor-outdoor dining space opening onto a timber deck",
+   "category": "dining",
+   "files": {
+    "d": "assets/images/dining-04-d.webp",
+    "t": "assets/images/dining-04-t.webp",
+    "m": "assets/images/dining-04-m.webp"
+   },
+   "used_on": [
+    "gallery/",
+    "home-interior/dining-room-interior/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "storage-01",
+   "unsplash_photo": "https://unsplash.com/photos/1595428774223-ef52624120d2",
+   "original_url": "https://images.unsplash.com/photo-1595428774223-ef52624120d2",
+   "alt": "Tall timber storage unit with open cubby shelving",
+   "category": "storage",
+   "files": {
+    "d": "assets/images/storage-01-d.webp",
+    "t": "assets/images/storage-01-t.webp",
+    "m": "assets/images/storage-01-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/",
+    "home-interior/wardrobes-and-loft/",
+    "portfolio/",
+    "portfolio/wardrobe/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "storage-02",
+   "unsplash_photo": "https://unsplash.com/photos/1622372738946-62e02505feb3",
+   "original_url": "https://images.unsplash.com/photo-1622372738946-62e02505feb3",
+   "alt": "Dark glass-fronted tall unit with a timber breakfast counter",
+   "category": "storage",
+   "files": {
+    "d": "assets/images/storage-02-d.webp",
+    "t": "assets/images/storage-02-t.webp",
+    "m": "assets/images/storage-02-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/wardrobes-and-loft/",
+    "portfolio/",
+    "portfolio/wardrobe/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "storage-03",
+   "unsplash_photo": "https://unsplash.com/photos/1558211583-d26f610c1eb1",
+   "original_url": "https://images.unsplash.com/photo-1558211583-d26f610c1eb1",
+   "alt": "White low cabinet with timber top below a round mirror",
+   "category": "storage",
+   "files": {
+    "d": "assets/images/storage-03-d.webp",
+    "t": "assets/images/storage-03-t.webp",
+    "m": "assets/images/storage-03-m.webp"
+   },
+   "used_on": [
+    "gallery/",
+    "home-interior/crockery-unit/",
+    "portfolio/",
+    "portfolio/pooja-shelves/"
+   ],
+   "note": "Pooja Shelves (closest match): low cabinet below mirror."
+  },
+  {
+   "key": "tvunit-01",
+   "unsplash_photo": "https://unsplash.com/photos/1594026112284-02bb6f3352fe",
+   "original_url": "https://images.unsplash.com/photo-1594026112284-02bb6f3352fe",
+   "alt": "Floating TV unit with walnut shelves and display niches",
+   "category": "tvunit",
+   "files": {
+    "d": "assets/images/tvunit-01-d.webp",
+    "t": "assets/images/tvunit-01-t.webp",
+    "m": "assets/images/tvunit-01-m.webp"
+   },
+   "used_on": [
+    "gallery/",
+    "home-interior/",
+    "home-interior/tv-unit/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "tvunit-02",
+   "unsplash_photo": "https://unsplash.com/photos/1598928506311-c55ded91a20c",
+   "original_url": "https://images.unsplash.com/photo-1598928506311-c55ded91a20c",
+   "alt": "Coffered-ceiling family room with a built-in media wall",
+   "category": "tvunit",
+   "files": {
+    "d": "assets/images/tvunit-02-d.webp",
+    "t": "assets/images/tvunit-02-t.webp",
+    "m": "assets/images/tvunit-02-m.webp"
+   },
+   "used_on": [
+    "commercial-interior/",
+    "commercial-interior/false-ceiling/",
+    "gallery/",
+    "home-interior/tv-unit/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "crockery-01",
+   "unsplash_photo": "https://unsplash.com/photos/1615874694520-474822394e73",
+   "original_url": "https://images.unsplash.com/photo-1615874694520-474822394e73",
+   "alt": "Built-in display shelving in grey flanking a fireplace",
+   "category": "crockery",
+   "files": {
+    "d": "assets/images/crockery-01-d.webp",
+    "t": "assets/images/crockery-01-t.webp",
+    "m": "assets/images/crockery-01-m.webp"
+   },
+   "used_on": [
+    "gallery/",
+    "home-interior/",
+    "home-interior/crockery-unit/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "crockery-02",
+   "unsplash_photo": "https://unsplash.com/photos/1615875605825-5eb9bb5d52ac",
+   "original_url": "https://images.unsplash.com/photo-1615875605825-5eb9bb5d52ac",
+   "alt": "Open display shelving styled with ceramics and plants",
+   "category": "crockery",
+   "files": {
+    "d": "assets/images/crockery-02-d.webp",
+    "t": "assets/images/crockery-02-t.webp",
+    "m": "assets/images/crockery-02-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/crockery-unit/",
+    "portfolio/",
+    "portfolio/pooja-shelves/"
+   ],
+   "note": "Pooja Shelves (closest match): open display shelving."
+  },
+  {
+   "key": "decor-01",
+   "unsplash_photo": "https://unsplash.com/photos/1618220048045-10a6dbdf83e0",
+   "original_url": "https://images.unsplash.com/photo-1618220048045-10a6dbdf83e0",
+   "alt": "Styled console with framed art and dried pampas",
+   "category": "decor",
+   "files": {
+    "d": "assets/images/decor-01-d.webp",
+    "t": "assets/images/decor-01-t.webp",
+    "m": "assets/images/decor-01-m.webp"
+   },
+   "used_on": [
+    "gallery/",
+    "portfolio/",
+    "portfolio/pooja-shelves/"
+   ],
+   "note": "Pooja Shelves (closest match): styled console."
+  },
+  {
+   "key": "decor-02",
+   "unsplash_photo": "https://unsplash.com/photos/1618220179428-22790b461013",
+   "original_url": "https://images.unsplash.com/photo-1618220179428-22790b461013",
+   "alt": "Mustard sideboard with an orange armchair and arched mirror",
+   "category": "decor",
+   "files": {
+    "d": "assets/images/decor-02-d.webp",
+    "t": "assets/images/decor-02-t.webp",
+    "m": "assets/images/decor-02-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "home-interior/interior-style/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "decor-03",
+   "unsplash_photo": "https://unsplash.com/photos/1618220252344-8ec99ec624b1",
+   "original_url": "https://images.unsplash.com/photo-1618220252344-8ec99ec624b1",
+   "alt": "Entryway niche with a round mirror, bench and indoor plant",
+   "category": "decor",
+   "files": {
+    "d": "assets/images/decor-03-d.webp",
+    "t": "assets/images/decor-03-t.webp",
+    "m": "assets/images/decor-03-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "portfolio/",
+    "portfolio/pooja-shelves/"
+   ],
+   "note": "Pooja Shelves: no dedicated pooja photo available; closest match is a niche with mirror and shelf. Replace with real pooja-unit photos."
+  },
+  {
+   "key": "decor-04",
+   "unsplash_photo": "https://unsplash.com/photos/1618219944342-824e40a13285",
+   "original_url": "https://images.unsplash.com/photo-1618219944342-824e40a13285",
+   "alt": "Sage-green reading corner with a velvet chair and brass bar cart",
+   "category": "decor",
+   "files": {
+    "d": "assets/images/decor-04-d.webp",
+    "t": "assets/images/decor-04-t.webp",
+    "m": "assets/images/decor-04-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "portfolio/",
+    "portfolio/pooja-shelves/",
+    "projects/coimbatore-apartment/"
+   ],
+   "note": "Pooja Shelves (closest match)."
+  },
+  {
+   "key": "wall-01",
+   "unsplash_photo": "https://unsplash.com/photos/1600494603989-9650cf6ddd3d",
+   "original_url": "https://images.unsplash.com/photo-1600494603989-9650cf6ddd3d",
+   "alt": "Study nook with a forest-green accent wall and framed prints",
+   "category": "wall",
+   "files": {
+    "d": "assets/images/wall-01-d.webp",
+    "t": "assets/images/wall-01-t.webp",
+    "m": "assets/images/wall-01-m.webp"
+   },
+   "used_on": [
+    "commercial-interior/wall-designs/",
+    "gallery/",
+    "home-interior/",
+    "home-interior/home-painting-services/",
+    "home-interior/wallpaper-design/",
+    "projects/coimbatore-apartment/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "wall-02",
+   "unsplash_photo": "https://unsplash.com/photos/1618221381711-42ca8ab6e908",
+   "original_url": "https://images.unsplash.com/photo-1618221381711-42ca8ab6e908",
+   "alt": "Gallery wall of colourful prints over an orange sectional",
+   "category": "wall",
+   "files": {
+    "d": "assets/images/wall-02-d.webp",
+    "t": "assets/images/wall-02-t.webp",
+    "m": "assets/images/wall-02-m.webp"
+   },
+   "used_on": [
+    "/",
+    "commercial-interior/",
+    "commercial-interior/wall-designs/",
+    "gallery/",
+    "home-interior/wallpaper-design/",
+    "projects/madurai-showroom/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "wall-03",
+   "unsplash_photo": "https://unsplash.com/photos/1618219740975-d40978bb7378",
+   "original_url": "https://images.unsplash.com/photo-1618219740975-d40978bb7378",
+   "alt": "Bottle-green wall with abstract art above a grey sofa",
+   "category": "wall",
+   "files": {
+    "d": "assets/images/wall-03-d.webp",
+    "t": "assets/images/wall-03-t.webp",
+    "m": "assets/images/wall-03-m.webp"
+   },
+   "used_on": [
+    "gallery/",
+    "home-interior/wallpaper-design/",
+    "office-interior/wall-designs/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "outdoor-01",
+   "unsplash_photo": "https://unsplash.com/photos/1616593969747-4797dc75033e",
+   "original_url": "https://images.unsplash.com/photo-1616593969747-4797dc75033e",
+   "alt": "Balcony seating with planters and string lights",
+   "category": "outdoor",
+   "files": {
+    "d": "assets/images/outdoor-01-d.webp",
+    "t": "assets/images/outdoor-01-t.webp",
+    "m": "assets/images/outdoor-01-m.webp"
+   },
+   "used_on": [
+    "gallery/",
+    "home-interior/",
+    "home-interior/outdoor-utility-area-space-planning/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "outdoor-02",
+   "unsplash_photo": "https://unsplash.com/photos/1584132967334-10e028bd69f7",
+   "original_url": "https://images.unsplash.com/photo-1584132967334-10e028bd69f7",
+   "alt": "Timber deck with lounge chairs overlooking water",
+   "category": "outdoor",
+   "files": {
+    "d": "assets/images/outdoor-02-d.webp",
+    "t": "assets/images/outdoor-02-t.webp",
+    "m": "assets/images/outdoor-02-m.webp"
+   },
+   "used_on": [
+    "gallery/",
+    "home-interior/outdoor-utility-area-space-planning/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "outdoor-03",
+   "unsplash_photo": "https://unsplash.com/photos/1600573472550-8090b5e0745e",
+   "original_url": "https://images.unsplash.com/photo-1600573472550-8090b5e0745e",
+   "alt": "Glass-walled lounge opening to a pool terrace",
+   "category": "outdoor",
+   "files": {
+    "d": "assets/images/outdoor-03-d.webp",
+    "t": "assets/images/outdoor-03-t.webp",
+    "m": "assets/images/outdoor-03-m.webp"
+   },
+   "used_on": [
+    "gallery/",
+    "home-interior/outdoor-utility-area-space-planning/",
+    "projects/adyar-villa/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "exterior-01",
+   "unsplash_photo": "https://unsplash.com/photos/1600585153490-76fb20a32601",
+   "original_url": "https://images.unsplash.com/photo-1600585153490-76fb20a32601",
+   "alt": "Modern home facade with timber screens lit at dusk",
+   "category": "exterior",
+   "files": {
+    "d": "assets/images/exterior-01-d.webp",
+    "t": "assets/images/exterior-01-t.webp",
+    "m": "assets/images/exterior-01-m.webp"
+   },
+   "used_on": [
+    "commercial-interior/glazing-cladding/",
+    "gallery/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "exterior-02",
+   "unsplash_photo": "https://unsplash.com/photos/1600585154526-990dced4db0d",
+   "original_url": "https://images.unsplash.com/photo-1600585154526-990dced4db0d",
+   "alt": "Open living space with sliding glass walls to the garden",
+   "category": "exterior",
+   "files": {
+    "d": "assets/images/exterior-02-d.webp",
+    "t": "assets/images/exterior-02-t.webp",
+    "m": "assets/images/exterior-02-m.webp"
+   },
+   "used_on": [
+    "gallery/",
+    "home-interior/outdoor-utility-area-space-planning/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "glazing-01",
+   "unsplash_photo": "https://unsplash.com/photos/1600585154340-be6161a56a0c",
+   "original_url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+   "alt": "Contemporary facade with dark cladding and large glazed openings",
+   "category": "glazing",
+   "files": {
+    "d": "assets/images/glazing-01-d.webp",
+    "t": "assets/images/glazing-01-t.webp",
+    "m": "assets/images/glazing-01-m.webp"
+   },
+   "used_on": [
+    "commercial-interior/glazing-cladding/",
+    "gallery/",
+    "office-interior/",
+    "office-interior/glazing-cladding/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "glazing-02",
+   "unsplash_photo": "https://unsplash.com/photos/1600566753376-12c8ab7fb75b",
+   "original_url": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b",
+   "alt": "Two-storey home with timber cladding and glass balustrades",
+   "category": "glazing",
+   "files": {
+    "d": "assets/images/glazing-02-d.webp",
+    "t": "assets/images/glazing-02-t.webp",
+    "m": "assets/images/glazing-02-m.webp"
+   },
+   "used_on": [
+    "commercial-interior/",
+    "commercial-interior/glazing-cladding/",
+    "gallery/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "office-01",
+   "unsplash_photo": "https://unsplash.com/photos/1497366811353-6870744d04b2",
+   "original_url": "https://images.unsplash.com/photo-1497366811353-6870744d04b2",
+   "alt": "Open-plan office with exposed ceiling and full-height windows",
+   "category": "office",
+   "files": {
+    "d": "assets/images/office-01-d.webp",
+    "t": "assets/images/office-01-t.webp",
+    "m": "assets/images/office-01-m.webp"
+   },
+   "used_on": [
+    "/",
+    "gallery/",
+    "office-interior/",
+    "office-interior/false-ceiling/",
+    "office-interior/fire-and-safety/",
+    "office-interior/havc-works/",
+    "portfolio/",
+    "portfolio/office/",
+    "projects/guindy-tech-office/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "office-02",
+   "unsplash_photo": "https://unsplash.com/photos/1524758631624-e2822e304c36",
+   "original_url": "https://images.unsplash.com/photo-1524758631624-e2822e304c36",
+   "alt": "Collaborative office lounge with soft seating and task lamps",
+   "category": "office",
+   "files": {
+    "d": "assets/images/office-02-d.webp",
+    "t": "assets/images/office-02-t.webp",
+    "m": "assets/images/office-02-m.webp"
+   },
+   "used_on": [
+    "commercial-interior/havc-works/",
+    "gallery/",
+    "office-interior/",
+    "office-interior/cabin-and-partitions/",
+    "office-interior/flooring-designs/",
+    "office-interior/wall-designs/",
+    "portfolio/",
+    "portfolio/office/",
+    "projects/guindy-tech-office/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "office-03",
+   "unsplash_photo": "https://unsplash.com/photos/1497215728101-856f4ea42174",
+   "original_url": "https://images.unsplash.com/photo-1497215728101-856f4ea42174",
+   "alt": "Bright workstation counter along a glazed office facade",
+   "category": "office",
+   "files": {
+    "d": "assets/images/office-03-d.webp",
+    "t": "assets/images/office-03-t.webp",
+    "m": "assets/images/office-03-m.webp"
+   },
+   "used_on": [
+    "gallery/",
+    "office-interior/glazing-cladding/",
+    "office-interior/network-control/",
+    "portfolio/",
+    "portfolio/office/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "office-04",
+   "unsplash_photo": "https://unsplash.com/photos/1497366216548-37526070297c",
+   "original_url": "https://images.unsplash.com/photo-1497366216548-37526070297c",
+   "alt": "Office corridor with polished floor and pantry joinery",
+   "category": "office",
+   "files": {
+    "d": "assets/images/office-04-d.webp",
+    "t": "assets/images/office-04-t.webp",
+    "m": "assets/images/office-04-m.webp"
+   },
+   "used_on": [
+    "commercial-interior/fire-and-safety/",
+    "commercial-interior/flooring-designs/",
+    "commercial-interior/network-control/",
+    "gallery/",
+    "office-interior/",
+    "office-interior/access-control-system/",
+    "office-interior/cctv/",
+    "office-interior/door-system/",
+    "office-interior/fire-and-safety/",
+    "office-interior/flooring-designs/",
+    "projects/trichy-clinic/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "office-05",
+   "unsplash_photo": "https://unsplash.com/photos/1600508774634-4e11d34730e2",
+   "original_url": "https://images.unsplash.com/photo-1600508774634-4e11d34730e2",
+   "alt": "Office with a ceiling-mounted AC cassette and pendant lighting",
+   "category": "office",
+   "files": {
+    "d": "assets/images/office-05-d.webp",
+    "t": "assets/images/office-05-t.webp",
+    "m": "assets/images/office-05-m.webp"
+   },
+   "used_on": [
+    "commercial-interior/",
+    "commercial-interior/false-ceiling/",
+    "commercial-interior/havc-works/",
+    "gallery/",
+    "office-interior/",
+    "office-interior/false-ceiling/",
+    "office-interior/havc-works/",
+    "office-interior/lights-works/",
+    "projects/guindy-tech-office/"
+   ],
+   "note": "HAVC Works & False Ceiling: shows AC cassette in ceiling."
+  },
+  {
+   "key": "cabin-01",
+   "unsplash_photo": "https://unsplash.com/photos/1497366412874-3415097a27e7",
+   "original_url": "https://images.unsplash.com/photo-1497366412874-3415097a27e7",
+   "alt": "Black-framed glass cabin partitions in a modern office",
+   "category": "cabin",
+   "files": {
+    "d": "assets/images/cabin-01-d.webp",
+    "t": "assets/images/cabin-01-t.webp",
+    "m": "assets/images/cabin-01-m.webp"
+   },
+   "used_on": [
+    "commercial-interior/cabin-and-partitions/",
+    "gallery/",
+    "office-interior/",
+    "office-interior/access-control-system/",
+    "office-interior/cabin-and-partitions/",
+    "office-interior/door-system/",
+    "office-interior/glazing-cladding/",
+    "portfolio/",
+    "portfolio/office/",
+    "projects/guindy-tech-office/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "cabin-02",
+   "unsplash_photo": "https://unsplash.com/photos/1497366754035-f200968a6e72",
+   "original_url": "https://images.unsplash.com/photo-1497366754035-f200968a6e72",
+   "alt": "Glass-partitioned meeting cabins with lounge seating",
+   "category": "cabin",
+   "files": {
+    "d": "assets/images/cabin-02-d.webp",
+    "t": "assets/images/cabin-02-t.webp",
+    "m": "assets/images/cabin-02-m.webp"
+   },
+   "used_on": [
+    "commercial-interior/",
+    "commercial-interior/access-control-system/",
+    "commercial-interior/cabin-and-partitions/",
+    "commercial-interior/door-system/",
+    "gallery/",
+    "office-interior/",
+    "office-interior/cabin-and-partitions/",
+    "office-interior/door-system/",
+    "portfolio/",
+    "portfolio/office/",
+    "projects/trichy-clinic/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "conference-01",
+   "unsplash_photo": "https://unsplash.com/photos/1431540015161-0bf868a2d407",
+   "original_url": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407",
+   "alt": "Boardroom with a long table and executive chairs",
+   "category": "conference",
+   "files": {
+    "d": "assets/images/conference-01-d.webp",
+    "t": "assets/images/conference-01-t.webp",
+    "m": "assets/images/conference-01-m.webp"
+   },
+   "used_on": [
+    "commercial-interior/",
+    "commercial-interior/video-conferencing-works/",
+    "gallery/",
+    "office-interior/havc-works/",
+    "office-interior/video-conferencing-works/",
+    "portfolio/",
+    "portfolio/office/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "conference-02",
+   "unsplash_photo": "https://unsplash.com/photos/1462826303086-329426d1aef5",
+   "original_url": "https://images.unsplash.com/photo-1462826303086-329426d1aef5",
+   "alt": "Conference room with a screen wall and panoramic windows",
+   "category": "conference",
+   "files": {
+    "d": "assets/images/conference-02-d.webp",
+    "t": "assets/images/conference-02-t.webp",
+    "m": "assets/images/conference-02-m.webp"
+   },
+   "used_on": [
+    "gallery/",
+    "office-interior/",
+    "office-interior/false-ceiling/",
+    "office-interior/lights-works/",
+    "office-interior/video-conferencing-works/",
+    "portfolio/",
+    "portfolio/office/",
+    "projects/guindy-tech-office/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "conference-03",
+   "unsplash_photo": "https://unsplash.com/photos/1517502884422-41eaead166d4",
+   "original_url": "https://images.unsplash.com/photo-1517502884422-41eaead166d4",
+   "alt": "Meeting room with a timber table and city views",
+   "category": "conference",
+   "files": {
+    "d": "assets/images/conference-03-d.webp",
+    "t": "assets/images/conference-03-t.webp",
+    "m": "assets/images/conference-03-m.webp"
+   },
+   "used_on": [
+    "commercial-interior/video-conferencing-works/",
+    "gallery/",
+    "office-interior/video-conferencing-works/",
+    "office-interior/wall-designs/",
+    "portfolio/",
+    "portfolio/office/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "lounge-01",
+   "unsplash_photo": "https://unsplash.com/photos/1590381105924-c72589b9ef3f",
+   "original_url": "https://images.unsplash.com/photo-1590381105924-c72589b9ef3f",
+   "alt": "Wood-panelled lounge with warm lighting and leather seating",
+   "category": "lounge",
+   "files": {
+    "d": "assets/images/lounge-01-d.webp",
+    "t": "assets/images/lounge-01-t.webp",
+    "m": "assets/images/lounge-01-m.webp"
+   },
+   "used_on": [
+    "/",
+    "commercial-interior/",
+    "commercial-interior/false-ceiling/",
+    "commercial-interior/havc-works/",
+    "commercial-interior/lights-works/",
+    "commercial-interior/video-conferencing-works/",
+    "commercial-interior/wall-designs/",
+    "gallery/",
+    "projects/madurai-showroom/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "lounge-02",
+   "unsplash_photo": "https://unsplash.com/photos/1638541420159-cadd0634f08f",
+   "original_url": "https://images.unsplash.com/photo-1638541420159-cadd0634f08f",
+   "alt": "Reception lounge with a glass staircase and grey armchairs",
+   "category": "lounge",
+   "files": {
+    "d": "assets/images/lounge-02-d.webp",
+    "t": "assets/images/lounge-02-t.webp",
+    "m": "assets/images/lounge-02-m.webp"
+   },
+   "used_on": [
+    "commercial-interior/",
+    "commercial-interior/access-control-system/",
+    "commercial-interior/cabin-and-partitions/",
+    "commercial-interior/cctv/",
+    "commercial-interior/door-system/",
+    "commercial-interior/fire-and-safety/",
+    "commercial-interior/flooring-designs/",
+    "gallery/",
+    "projects/madurai-showroom/",
+    "projects/trichy-clinic/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "flooring-01",
+   "unsplash_photo": "https://unsplash.com/photos/1630699144867-37acec97df5a",
+   "original_url": "https://images.unsplash.com/photo-1630699144867-37acec97df5a",
+   "alt": "Empty room with wide-plank wood-look flooring",
+   "category": "flooring",
+   "files": {
+    "d": "assets/images/flooring-01-d.webp",
+    "t": "assets/images/flooring-01-t.webp",
+    "m": "assets/images/flooring-01-m.webp"
+   },
+   "used_on": [
+    "commercial-interior/",
+    "commercial-interior/flooring-designs/",
+    "gallery/",
+    "office-interior/",
+    "office-interior/flooring-designs/",
+    "projects/madurai-showroom/",
+    "projects/trichy-clinic/"
+   ],
+   "note": "Flooring Designs: empty room with wood-look floor."
+  },
+  {
+   "key": "lighting-01",
+   "unsplash_photo": "https://unsplash.com/photos/1513506003901-1e6a229e2d15",
+   "original_url": "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15",
+   "alt": "White pendant lamp against a teal wall",
+   "category": "lighting",
+   "files": {
+    "d": "assets/images/lighting-01-d.webp",
+    "t": "assets/images/lighting-01-t.webp",
+    "m": "assets/images/lighting-01-m.webp"
+   },
+   "used_on": [
+    "commercial-interior/lights-works/",
+    "gallery/",
+    "office-interior/",
+    "office-interior/lights-works/",
+    "projects/trichy-clinic/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "lighting-02",
+   "unsplash_photo": "https://unsplash.com/photos/1618219908412-a29a1bb7b86e",
+   "original_url": "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e",
+   "alt": "Woven pendant lamp above a cane console and round mirror",
+   "category": "lighting",
+   "files": {
+    "d": "assets/images/lighting-02-d.webp",
+    "t": "assets/images/lighting-02-t.webp",
+    "m": "assets/images/lighting-02-m.webp"
+   },
+   "used_on": [
+    "commercial-interior/",
+    "commercial-interior/lights-works/",
+    "gallery/",
+    "portfolio/",
+    "portfolio/pooja-shelves/",
+    "projects/madurai-showroom/"
+   ],
+   "note": "Pooja Shelves (closest match)."
+  },
+  {
+   "key": "cctv-01",
+   "unsplash_photo": "https://unsplash.com/photos/1557597774-9d273605dfa9",
+   "original_url": "https://images.unsplash.com/photo-1557597774-9d273605dfa9",
+   "alt": "Rows of security cameras mounted on a wall",
+   "category": "tech",
+   "files": {
+    "d": "assets/images/cctv-01-d.webp",
+    "t": "assets/images/cctv-01-t.webp",
+    "m": "assets/images/cctv-01-m.webp"
+   },
+   "used_on": [
+    "commercial-interior/",
+    "commercial-interior/cctv/",
+    "office-interior/",
+    "office-interior/cctv/",
+    "projects/madurai-showroom/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "access-01",
+   "unsplash_photo": "https://unsplash.com/photos/1558002038-1055907df827",
+   "original_url": "https://images.unsplash.com/photo-1558002038-1055907df827",
+   "alt": "Smart door lock controlled from a mobile phone",
+   "category": "tech",
+   "files": {
+    "d": "assets/images/access-01-d.webp",
+    "t": "assets/images/access-01-t.webp",
+    "m": "assets/images/access-01-m.webp"
+   },
+   "used_on": [
+    "commercial-interior/",
+    "commercial-interior/access-control-system/",
+    "commercial-interior/door-system/",
+    "office-interior/",
+    "office-interior/access-control-system/",
+    "projects/trichy-clinic/"
+   ],
+   "note": "Access Control & Door System (closest match): smart lock."
+  },
+  {
+   "key": "network-01",
+   "unsplash_photo": "https://unsplash.com/photos/1544197150-b99a580bb7a8",
+   "original_url": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8",
+   "alt": "Structured network cabling in a patch panel",
+   "category": "tech",
+   "files": {
+    "d": "assets/images/network-01-d.webp",
+    "t": "assets/images/network-01-t.webp",
+    "m": "assets/images/network-01-m.webp"
+   },
+   "used_on": [
+    "commercial-interior/network-control/",
+    "office-interior/",
+    "office-interior/network-control/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "network-02",
+   "unsplash_photo": "https://unsplash.com/photos/1558494949-ef010cbdcc31",
+   "original_url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31",
+   "alt": "Server rack with neatly dressed data cables",
+   "category": "tech",
+   "files": {
+    "d": "assets/images/network-02-d.webp",
+    "t": "assets/images/network-02-t.webp",
+    "m": "assets/images/network-02-m.webp"
+   },
+   "used_on": [
+    "commercial-interior/",
+    "commercial-interior/cctv/",
+    "commercial-interior/network-control/",
+    "office-interior/cctv/",
+    "office-interior/network-control/",
+    "projects/guindy-tech-office/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "electrical-01",
+   "unsplash_photo": "https://unsplash.com/photos/1621905251189-08b45d6a269e",
+   "original_url": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e",
+   "alt": "Electrician in a hard hat wiring a distribution board",
+   "category": "services",
+   "files": {
+    "d": "assets/images/electrical-01-d.webp",
+    "t": "assets/images/electrical-01-t.webp",
+    "m": "assets/images/electrical-01-m.webp"
+   },
+   "used_on": [
+    "home-interior/",
+    "home-interior/electrical-and-plumbing-work/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "plumbing-01",
+   "unsplash_photo": "https://unsplash.com/photos/1607472586893-edb57bdc0e39",
+   "original_url": "https://images.unsplash.com/photo-1607472586893-edb57bdc0e39",
+   "alt": "Exposed plumbing pipes and valves on a brick wall",
+   "category": "services",
+   "files": {
+    "d": "assets/images/plumbing-01-d.webp",
+    "t": "assets/images/plumbing-01-t.webp",
+    "m": "assets/images/plumbing-01-m.webp"
+   },
+   "used_on": [
+    "commercial-interior/fire-and-safety/",
+    "home-interior/electrical-and-plumbing-work/",
+    "office-interior/fire-and-safety/"
+   ],
+   "note": "Fire and Safety (closest match): exposed pipework; no fire-system photo available."
+  },
+  {
+   "key": "painting-01",
+   "unsplash_photo": "https://unsplash.com/photos/1562259949-e8e7689d7828",
+   "original_url": "https://images.unsplash.com/photo-1562259949-e8e7689d7828",
+   "alt": "Paint roller applying a fresh coat of blue paint",
+   "category": "services",
+   "files": {
+    "d": "assets/images/painting-01-d.webp",
+    "t": "assets/images/painting-01-t.webp",
+    "m": "assets/images/painting-01-m.webp"
+   },
+   "used_on": [
+    "home-interior/",
+    "home-interior/home-painting-services/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "process-01",
+   "unsplash_photo": "https://unsplash.com/photos/1503387762-592deb58ef4e",
+   "original_url": "https://images.unsplash.com/photo-1503387762-592deb58ef4e",
+   "alt": "Designer sketching a floor plan at a drafting table",
+   "category": "process",
+   "files": {
+    "d": "assets/images/process-01-d.webp",
+    "t": "assets/images/process-01-t.webp",
+    "m": "assets/images/process-01-m.webp"
+   },
+   "used_on": [
+    "about/",
+    "home-interior/",
+    "home-interior/indoor-space-planning/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "process-02",
+   "unsplash_photo": "https://unsplash.com/photos/1581092160562-40aa08e78837",
+   "original_url": "https://images.unsplash.com/photo-1581092160562-40aa08e78837",
+   "alt": "Overhead view of an architect drawing layouts",
+   "category": "process",
+   "files": {
+    "d": "assets/images/process-02-d.webp",
+    "t": "assets/images/process-02-t.webp",
+    "m": "assets/images/process-02-m.webp"
+   },
+   "used_on": [
+    "home-interior/indoor-space-planning/",
+    "process/"
+   ],
+   "note": ""
+  },
+  {
+   "key": "process-03",
+   "unsplash_photo": "https://unsplash.com/photos/1589939705384-5185137a7f0f",
+   "original_url": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f",
+   "alt": "Carpenter cutting timber on site",
+   "category": "process",
+   "files": {
+    "d": "assets/images/process-03-d.webp",
+    "t": "assets/images/process-03-t.webp",
+    "m": "assets/images/process-03-m.webp"
+   },
+   "used_on": [],
+   "note": ""
+  }
+ ]
+}

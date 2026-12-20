@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-root="../" data-page="admin">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; frame-src 'self'; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Website Admin</title>
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/css/admin.css">
+<script src="../assets/js/guard.js"></script>
+</head>
+<body>
+<noscript>JavaScript is required for the admin dashboard.</noscript>
+
+<!-- LOGIN -->
+<section class="login" id="login">
+  <form class="login__card" id="loginForm" autocomplete="off">
+    <img src="../assets/img/logo-mark.svg" alt="" width="54" height="54">
+    <h1>Website admin</h1>
+    <p class="muted">Sign in to edit your website.</p>
+    <label>Customer ID<input name="slug" required maxlength="40" pattern="[a-z0-9][a-z0-9\-]{1,39}" autocapitalize="off" spellcheck="false" placeholder="e.g. demo"></label>
+    <label>Password<input name="pass" type="password" required maxlength="128" autocomplete="current-password"></label>
+    <button class="a-btn a-btn--primary" type="submit">Sign in</button>
+    <p class="msg" id="loginMsg" role="alert"></p>
+  </form>
+</section>
+
+<!-- APP -->
+<div class="app" id="app" hidden>
+  <header class="top">
+    <div class="top__brand"><img src="../assets/img/logo-mark.svg" alt="" width="30" height="30"><strong id="tName">Admin</strong></div>
+    <div class="top__status" id="status">All changes published</div>
+    <div class="top__acts">
+      <a class="a-btn" id="liveLink" href="../" target="_blank" rel="noopener">View site</a>
+      <button class="a-btn a-btn--primary" type="button" data-goto="publish">Publish</button>
+      <button class="a-btn a-btn--ghost" type="button" id="logout">Sign out</button>
+    </div>
+  </header>
+  <nav class="tabs" aria-label="Dashboard sections">
+    <button type="button" data-tab="overview" aria-current="true">Overview</button>
+    <button type="button" data-tab="editor">Visual editor</button>
+    <button type="button" data-tab="business">Business details</button>
+    <button type="button" data-tab="theme">Theme &amp; fonts</button>
+    <button type="button" data-tab="menu">Menu &amp; pages</button>
+    <button type="button" data-tab="media">Media library</button>
+    <button type="button" data-tab="publish">Publish</button>
+    <button type="button" data-tab="help">Help</button>
+  </nav>
+  <main class="panes">
+    <!-- overview -->
+    <section class="pane" data-pane="overview">
+      <h2>Welcome</h2>
+      <div class="grid3">
+        <div class="tile"><span class="muted">Your unique website link</span><code id="uniqueUrl"></code><button class="a-btn a-btn--sm" type="button" id="copyUrl">Copy link</button></div>
+        <div class="tile"><span class="muted">Media used</span><div id="ovQuota"></div></div>
+        <div class="tile"><span class="muted">Draft status</span><div id="ovDraft"></div></div>
+      </div>
+      <h3>Quick start</h3>
+      <ol class="steps">
+        <li><strong>Visual editor:</strong> pick a page, click any text to type over it, click “Change image” on any photo. Each section has Hide/Show, Undo and Redo (3 steps).</li>
+        <li><strong>Business details:</strong> phone, WhatsApp, address, map, social links, prices and videos.</li>
+        <li><strong>Theme &amp; fonts:</strong> colours and typography for the whole site.</li>
+        <li><strong>Publish:</strong> pushes your changes live. Drafts are kept in this browser until you publish.</li>
+      </ol>
+    </section>
+
+    <!-- visual editor -->
+    <section class="pane pane--editor" data-pane="editor" hidden>
+      <div class="ed-bar">
+        <label class="ed-page">Page<select id="pageSel"></select></label>
+        <div class="seg" role="group" aria-label="Preview device">
+          <button type="button" data-dev="m" aria-pressed="true">Mobile</button><button type="button" data-dev="t" aria-pressed="false">Tablet</button><button type="button" data-dev="d" aria-pressed="false">Desktop</button>
+        </div>
+        <button class="a-btn a-btn--sm" type="button" id="reloadFrame">Reload</button>
+      </div>
+      <div class="ed-wrap">
+        <div class="ed-stage" id="stage"><iframe id="frame" title="Website preview" src="about:blank"></iframe></div>
+        <aside class="ed-side">
+          <h3>Sections on this page</h3>
+          <p class="muted small">Hidden sections stay in the editor (faded) but are not shown to visitors.</p>
+          <ul class="seclist" id="secList"></ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- business -->
+    <section class="pane" data-pane="business" hidden>
+      <div class="pane__head"><h2>Business details</h2><div class="ur" data-ur="business"></div></div>
+      <p class="muted">Defaults come from the customer sheet (tenants.xlsx). Anything you change here overrides it for this website only.</p>
+      <form class="fields" id="bizForm"></form>
+    </section>
+
+    <!-- theme -->
+    <section class="pane" data-pane="theme" hidden>
+      <div class="pane__head"><h2>Theme &amp; fonts</h2><div class="ur" data-ur="theme"></div></div>
+      <h3>Presets</h3><div class="presets" id="presets"></div>
+      <h3>Colours</h3><div class="fields fields--colors" id="colorFields"></div>
+      <h3>Fonts</h3><div class="fields" id="fontFields"></div>
+      <div class="theme-prev" id="themePrev"><span class="tp-h">Spaces that feel like home</span><span class="tp-b">Body text looks like this. Clear, calm and easy to read.</span><span class="tp-btn">Book visit</span></div>
+    </section>
+
+    <!-- menu -->
+    <section class="pane" data-pane="menu" hidden>
+      <div class="pane__head"><h2>Menu &amp; pages</h2><div class="ur" data-ur="menu"></div></div>
+      <p class="muted">Choose which pages appear in the menus and page listings (useful for demos). Unticked pages still exist but are not linked in the menu.</p>
+      <div class="row"><button class="a-btn a-btn--sm" type="button" id="menuAll">Show all pages</button><button class="a-btn a-btn--sm" type="button" id="menuNone">Untick all</button><span class="muted" id="menuCount"></span></div>
+      <div class="pagelist" id="pageList"></div>
+    </section>
+
+    <!-- media -->
+    <section class="pane" data-pane="media" hidden>
+      <h2>Media library</h2>
+      <div class="quota" id="quota"></div>
+      <div class="upload">
+        <h3>Upload</h3>
+        <div class="fields">
+          <label>What are you uploading?
+            <select id="upKind">
+              <option value="image-auto">Photo – one image, auto-cropped for mobile, tablet and desktop</option>
+              <option value="image-d">Photo – desktop version only (16:10, min 1600×1000)</option>
+              <option value="image-t">Photo – tablet version only (5:4, min 1200×960)</option>
+              <option value="image-m">Photo – mobile version only (3:4, min 720×960)</option>
+              <option value="video-d">Hero video – desktop (16:9, min 1280×720)</option>
+              <option value="video-t">Hero video – tablet (4:3, min 1024×768)</option>
+              <option value="video-m">Hero video – mobile (9:16, min 720×1280)</option>
+              <option value="video-reel">Showreel video (any shape, MP4)</option>
+            </select></label>
+          <label>File<input type="file" id="upFile" accept="image/jpeg,image/png,image/webp,video/mp4,video/webm"></label>
+        </div>
+        <div class="upmsg" id="upMsg" role="status" aria-live="polite"></div>
+      </div>
+      <h3>Your media</h3>
+      <div class="mgrid" id="mediaGrid"></div>
+    </section>
+
+    <!-- publish -->
+    <section class="pane" data-pane="publish" hidden>
+      <h2>Publish</h2>
+      <p>Your edits are saved as a draft in this browser. Publishing writes them to the website’s GitHub repository; the live site updates in about a minute.</p>
+      <div class="fields">
+        <label>GitHub owner<input id="ghOwner" maxlength="60" autocapitalize="off" spellcheck="false"></label>
+        <label>Repository<input id="ghRepo" maxlength="100" autocapitalize="off" spellcheck="false"></label>
+        <label>Branch<input id="ghBranch" maxlength="60" value="main"></label>
+        <label>Publishing key (GitHub fine-grained token)<input id="ghToken" type="password" autocomplete="off" maxlength="200" placeholder="github_pat_…"></label>
+      </div>
+      <p class="muted small">The key is kept only in this browser tab and is forgotten when you close it. Ask your website provider for a key limited to this website’s repository with “Contents: read &amp; write”.</p>
+      <div class="row"><button class="a-btn a-btn--primary" type="button" id="publishBtn">Publish changes</button>
+        <button class="a-btn" type="button" id="exportBtn">Download draft (.json)</button>
+        <label class="a-btn">Import draft<input type="file" id="importFile" accept="application/json" hidden></label>
+        <button class="a-btn a-btn--ghost" type="button" id="discardBtn">Discard draft</button></div>
+      <ol class="log" id="pubLog"></ol>
+    </section>
+
+    <!-- help -->
+    <section class="pane" data-pane="help" hidden>
+      <h2>Help</h2>
+      <h3>Image sizes</h3>
+      <table class="tbl"><thead><tr><th>Device</th><th>Shape</th><th>Minimum size</th></tr></thead>
+        <tbody><tr><td>Desktop / laptop</td><td>16:10 landscape</td><td>1600 × 1000 px</td></tr><tr><td>Tablet</td><td>5:4</td><td>1200 × 960 px</td></tr><tr><td>Mobile</td><td>3:4 portrait</td><td>720 × 960 px</td></tr></tbody></table>
+      <h3>Video sizes (hero)</h3>
+      <table class="tbl"><thead><tr><th>Device</th><th>Shape</th><th>Size</th></tr></thead>
+        <tbody><tr><td>Desktop</td><td>16:9</td><td>1920 × 1080 (min 1280 × 720)</td></tr><tr><td>Tablet</td><td>4:3</td><td>1280 × 960 (min 1024 × 768)</td></tr><tr><td>Mobile</td><td>9:16 portrait</td><td>720 × 1280</td></tr></tbody></table>
+      <p>Silent, 6–10 seconds, MP4 (H.264), under 8 MB is ideal for fast mobile loading.</p>
+      <h3>How to resize</h3>
+      <ul>
+        <li><strong>Photos:</strong> free tools such as Squoosh (squoosh.app), Canva (Resize), Photopea (Image → Canvas size) or your phone’s Crop tool with a fixed ratio. Or simply use the “Fix automatically” button the uploader offers.</li>
+        <li><strong>Videos:</strong> HandBrake (free): Dimensions → Cropping “Custom”, set the width/height above, Video → H.264, quality RF 26, untick Audio. Or ffmpeg, e.g. for mobile:<br><code>ffmpeg -i in.mp4 -vf "crop=ih*9/16:ih,scale=720:1280" -an -t 10 -c:v libx264 -crf 26 out-mobile.mp4</code></li>
+      </ul>
+      <h3>Limits</h3>
+      <p id="helpQuota"></p>
+    </section>
+  </main>
+</div>
+
+<!-- image picker -->
+<div class="modal" id="picker" hidden role="dialog" aria-modal="true" aria-labelledby="pickTitle">
+  <div class="modal__box">
+    <div class="modal__head"><h2 id="pickTitle">Choose an image</h2><button type="button" class="x" data-close aria-label="Close">&times;</button></div>
+    <div class="modal__body">
+      <div class="row"><label class="a-btn a-btn--primary">Upload new photo<input type="file" id="pickUpload" accept="image/jpeg,image/png,image/webp" hidden></label>
+        <button class="a-btn" type="button" id="pickReset">Reset to original</button>
+        <label class="grow">Alt text (describe the photo)<input id="pickAlt" maxlength="200"></label></div>
+      <div class="upmsg" id="pickMsg" role="status"></div>
+      <h3>Your uploads</h3><div class="mgrid mgrid--pick" id="pickMine"></div>
+      <h3>Built-in photos</h3><div class="mgrid mgrid--pick" id="pickStock"></div>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/js/site-config.js" defer></script>
+<script src="../assets/js/xlsx-lite.js" defer></script>
+<script src="../assets/js/tenant.js" defer></script>
+<script src="../assets/js/admin.js" defer></script>
+</body>
+</html>
